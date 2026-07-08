@@ -1,0 +1,27 @@
+{
+  "name": "spark-rithish/ak-gym-management",
+  "description": "Smart Gym Management System - A modern web-based application for managing fitness centers",
+  "type": "project",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "SPARK-RITHISH",
+      "email": "spark.rithish@example.com"
+    }
+  ],
+  "require": {
+    "php": ">=7.4"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "AKGym\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "serve": "php -S localhost:8000 -t public"
+  }
+}

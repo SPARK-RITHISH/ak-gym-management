@@ -1,0 +1,43 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+
+# Logs
+*.log
+
+# Dependencies
+vendor/
+node_modules/
+composer.lock
+package-lock.json
+
+# Cache
+.cache/
+temp/
+tmp/
+
+# Database
+*.sql
+!database/schema.sql
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Sensitive files
+config/database.php
+config/.env
+private_key.pem
+public_key.pem
+
+# Build files
+build/
+dist/
